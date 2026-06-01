@@ -2,6 +2,8 @@
 
 Append-only record of all wiki activity.
 
+## [2026-06-01] ingest | battle-cards (Kolsquare, Grin, SoPost) — 3 sources concurrentes. Créé : source/battle-cards, concept/competitive-landscape, entity/competitor-kolsquare, entity/competitor-grin, entity/competitor-sopost. Index mis à jour.
+
 ## [2026-06-01] ingest | case-studies.md — Index 179 case studies IM. Créé : source/case-studies-index, concept/case-studies-navigator. Index mis à jour.
 
 ## [2026-06-01] ingest | creator-app-ui-patterns.md — Référence UI 8 écrans app créateur + design tokens + flows CBP. Créé : source/creator-app-ui-patterns, concept/creator-app-experience. Mis à jour : entity/user-segment-nano-micro-creator. Index mis à jour.
