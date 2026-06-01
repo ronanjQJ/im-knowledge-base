@@ -6,6 +6,13 @@ Maintained by the LLM. Every page listed with a one-line summary.
 
 | Page Title | Type | One-line summary | Last updated |
 |---|---|---|---|
+| **CONCEPTS** | | | |
+| [Campaign Impact & ROI](concept/campaign-impact-roi.md) | concept | EMV, reporting, amplification TikTok/Meta, et refonte data ROI 2026 | 2026-06-01 |
+| [IM Feature Map](concept/im-feature-map.md) | concept | Features disponibles et roadmap organisées en 4 étapes : Recruit → Deliver → Operate → Impact | 2026-06-01 |
 | [IM Product Strategy](concept/im-product-strategy.md) | concept | OS neutre cross-plateforme pour programmes créateurs EU/US, posts + avis en un seul workflow | 2026-06-01 |
+| [Roadmap 2026](concept/roadmap-2026.md) | concept | Chantiers 2026 : communauté complète, modération IA, brief IA, Amplification Hub, Meta, Amazon | 2026-06-01 |
+| **SOURCES** | | | |
+| [IM Solution Features](source/solution-features.md) | source | Feature map actuelle + roadmap 2026, organisées en Recruit/Deliver/Operate/Impact | 2026-06-01 |
 | [IM Solution Vision](source/solution-vision.md) | source | Vision produit Confluence — positionnement, marchés, capacités clés et orientations 3 ans | 2026-06-01 |
+| **USER SEGMENTS** | | | |
 | [Nano/Micro Creator](entity/user-segment-nano-micro-creator.md) | user_segment | Créateurs petite audience, prioritaires pour qualité, rétention et ROI | 2026-06-01 |

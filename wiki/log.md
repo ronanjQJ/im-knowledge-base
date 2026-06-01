@@ -2,6 +2,8 @@
 
 Append-only record of all wiki activity.
 
+## [2026-06-01] ingest | solution-features.md — Feature map IM + roadmap 2026. Créé : source/solution-features, concept/im-feature-map, concept/roadmap-2026, concept/campaign-impact-roi. Index mis à jour.
+
 ## [2026-06-01] ingest | solution-vision.md — Vision produit IM Skeepers (Confluence 2850291740). Créé : source/solution-vision, concept/im-product-strategy, entity/user-segment-nano-micro-creator. Index mis à jour.
 
 ## [2026-06-01] init | Knowledge base scaffolded
