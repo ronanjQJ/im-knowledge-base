@@ -2,6 +2,8 @@
 
 Append-only record of all wiki activity.
 
+## [2026-06-01] ingest | 12 projets IM (scan) — Créé : source/projects-scan-2026, concept/active-projects-map + 4 pages projet (vision-2027, creator-recruitment-agent, downloadable-ugc, human-bureau). Index mis à jour.
+
 ## [2026-06-01] ingest | battle-cards (Kolsquare, Grin, SoPost) — 3 sources concurrentes. Créé : source/battle-cards, concept/competitive-landscape, entity/competitor-kolsquare, entity/competitor-grin, entity/competitor-sopost. Index mis à jour.
 
 ## [2026-06-01] ingest | case-studies.md — Index 179 case studies IM. Créé : source/case-studies-index, concept/case-studies-navigator. Index mis à jour.
