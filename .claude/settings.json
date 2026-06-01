@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "powershell",
+            "statusMessage": "Vérification des sources OneDrive...",
+            "command": "$sourcesFile = 'C:\\Users\\RonanJONCOUR\\Documents\\IM knowledge base\\SOURCES.md'; $stale = @(); Get-Content $sourcesFile | Select-Object -Skip 3 | ForEach-Object { if ($_ -match '^\\|\\s*([^|]+?)\\s*\\|\\s*`([^`]+)`\\s*\\|\\s*([^|]+?)\\s*\\|\\s*(\\d{4}-\\d{2}-\\d{2})\\s*\\|') { $name = $Matches[1].Trim(); $path = $Matches[2].Trim(); $ingestDate = [datetime]::ParseExact($Matches[4].Trim(), 'yyyy-MM-dd', $null); if (Test-Path $path) { $fileDate = (Get-Item $path).LastWriteTime.Date; if ($fileDate -gt $ingestDate) { $stale += \"$name (modifié le $($fileDate.ToString('yyyy-MM-dd')))\" } } } }; if ($stale.Count -gt 0) { $msg = 'Sources mises a jour depuis le dernier ingest : ' + ($stale -join ', ') + '. Informe lutilisateur et propose de reingerer ces fichiers.'; @{ hookSpecificOutput = @{ hookEventName = 'SessionStart'; additionalContext = $msg } } | ConvertTo-Json -Compress }"
+          }
+        ]
+      }
+    ]
+  }
+}
