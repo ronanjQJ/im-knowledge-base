@@ -6,3 +6,6 @@ Chemins OneDrive des sources ingérées. Pour mettre à jour le wiki : "réingè
 |---|---|---|---|
 | solution-vision | `C:\Users\RonanJONCOUR\OneDrive - Skeepers\R&D_Product Team - product-studio\context\IM\solution-content\solution-vision.md` | wiki/source/solution-vision.md | 2026-06-01 |
 | solution-features | `C:\Users\RonanJONCOUR\OneDrive - Skeepers\R&D_Product Team - product-studio\context\IM\solution-content\solution-features.md` | wiki/source/solution-features.md | 2026-06-01 |
+| crm-insights | `C:\Users\RonanJONCOUR\OneDrive - Skeepers\R&D_Product Team - product-studio\context\IM\solution-content\crm-insights.md` | wiki/source/crm-insights.md | 2026-06-01 |
+| confluence-index | `C:\Users\RonanJONCOUR\OneDrive - Skeepers\R&D_Product Team - product-studio\context\IM\solution-content\confluence-index.md` | wiki/source/confluence-index.md | 2026-06-01 |
+| creator-app-ui-patterns | `C:\Users\RonanJONCOUR\OneDrive - Skeepers\R&D_Product Team - product-studio\context\IM\creator-app-ui\ui-patterns.md` | wiki/source/creator-app-ui-patterns.md | 2026-06-01 |
