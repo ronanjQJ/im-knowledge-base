@@ -2,7 +2,7 @@
 type: entity
 entity_type: user_segment
 name: Nano/Micro Creator
-sources: [source/solution-vision]
+sources: [source/solution-vision, source/creator-app-ui-patterns]
 last_updated: 2026-06-01
 ---
 
@@ -16,6 +16,9 @@ TLDR: Créateurs à faible audience ciblés en priorité pour leur meilleure qua
 ## Top Pain Points (confidence-weighted)
 - Friction dans les workflows de collaboration (faible confiance — non documenté encore)
 - Sélection opaque : ne savent pas pourquoi ils sont choisis ou non (faible confiance)
+
+## Parcours app connu
+Le flow créateur complet est documenté dans [[creator-app-experience]] — 8 écrans de Store à Publish. Points de friction potentiels : Apply Modal en 5 étapes + 2 checkboxes, Orders List avec 7 tabs, flow CBP en double étape. [Source: source/creator-app-ui-patterns]
 
 ## Contradictions Across Sources
 Aucune — source unique à ce stade.
