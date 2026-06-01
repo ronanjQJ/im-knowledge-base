@@ -7,11 +7,15 @@ Maintained by the LLM. Every page listed with a one-line summary.
 | Page Title | Type | One-line summary | Last updated |
 |---|---|---|---|
 | **CONCEPTS** | | | |
-| [Campaign Impact & ROI](concept/campaign-impact-roi.md) | concept | EMV, reporting, amplification TikTok/Meta, et refonte data ROI 2026 | 2026-06-01 |
+| [Campaign Impact & ROI](concept/campaign-impact-roi.md) | concept | EMV, reporting, amplification TikTok/Meta — les XL churne malgré fort usage : le ROI storytelling est le vrai gap | 2026-06-01 |
+| [Churn Risk Signals](concept/churn-risk-signals.md) | concept | 49% de la base en churn risk — patterns par tier, industry et territory avec hypothèses | 2026-06-01 |
+| [Customer Segmentation](concept/customer-segmentation.md) | concept | Segmentation quantitative complète : taille, industry, territory, license — M-tier et US/EU gap sont les signaux clés | 2026-06-01 |
+| [Home Appliances Success Pattern](concept/home-appliances-success-pattern.md) | concept | Vertical le plus sain (churn 11%) — pattern à comprendre et répliquer | 2026-06-01 |
 | [IM Feature Map](concept/im-feature-map.md) | concept | Features disponibles et roadmap organisées en 4 étapes : Recruit → Deliver → Operate → Impact | 2026-06-01 |
 | [IM Product Strategy](concept/im-product-strategy.md) | concept | OS neutre cross-plateforme pour programmes créateurs EU/US, posts + avis en un seul workflow | 2026-06-01 |
 | [Roadmap 2026](concept/roadmap-2026.md) | concept | Chantiers 2026 : communauté complète, modération IA, brief IA, Amplification Hub, Meta, Amazon | 2026-06-01 |
 | **SOURCES** | | | |
+| [CRM Insights V2](source/crm-insights.md) | source | Snapshot CRM 549 comptes, $18M ARR — segmentation par taille/industry/territory/license, churn risk 49% | 2026-06-01 |
 | [IM Solution Features](source/solution-features.md) | source | Feature map actuelle + roadmap 2026, organisées en Recruit/Deliver/Operate/Impact | 2026-06-01 |
 | [IM Solution Vision](source/solution-vision.md) | source | Vision produit Confluence — positionnement, marchés, capacités clés et orientations 3 ans | 2026-06-01 |
 | **USER SEGMENTS** | | | |

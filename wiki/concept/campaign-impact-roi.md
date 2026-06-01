@@ -1,7 +1,7 @@
 ---
 type: concept
 title: Campaign Impact & ROI
-sources: [source/solution-features, source/solution-vision]
+sources: [source/solution-features, source/solution-vision, source/crm-insights]
 confidence: medium
 last_updated: 2026-06-01
 ---
@@ -14,6 +14,9 @@ TLDR: L'étape Impact mesure la performance UGC via EMV, reporting réseaux soci
 - **Amplification** : Spark Code TikTok disponible ; Meta en roadmap 2026
 - **Réutilisation UGC** : multi-download + licence capturée au moment de la publication
 - **Roadmap** : Amplification Hub (2026), intégration Meta, affiliation Amazon, refonte data ROI storytelling
+
+## Signal CRM clé
+Les XL clients (usage 1 936 UGC avg, GR adoption 66%) churne quand même à 34% — le pain point **n'est pas la feature manquante** mais probablement le reporting, le workflow ou la scalabilité. La refonte data ROI 2026 est donc critique pour ce segment. [Source: source/crm-insights]
 
 ## Gaps identifiés
 - Pas de définition précise des métriques cibles "Campaign Impact" dans les sources actuelles
