@@ -2,6 +2,8 @@
 
 Append-only record of all wiki activity.
 
+## [2026-06-01] ingest | case-studies.md — Index 179 case studies IM. Créé : source/case-studies-index, concept/case-studies-navigator. Index mis à jour.
+
 ## [2026-06-01] ingest | creator-app-ui-patterns.md — Référence UI 8 écrans app créateur + design tokens + flows CBP. Créé : source/creator-app-ui-patterns, concept/creator-app-experience. Mis à jour : entity/user-segment-nano-micro-creator. Index mis à jour.
 
 ## [2026-06-01] ingest | confluence-index.md — Index 28 pages Confluence IM. Créé : source/confluence-index, concept/confluence-navigation. Mis à jour : concept/roadmap-2026 (9 initiatives ajoutées). Index mis à jour.
