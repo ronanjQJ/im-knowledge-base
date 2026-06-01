@@ -1,63 +1,195 @@
-# Knowledge Base Schema
+# PM Knowledge Base Schema
 
-## What This Is
-A personal knowledge base about Influencer Marketing. Maintained by an LLM. The human curates sources and asks questions. The LLM writes and maintains the entire wiki.
+## About This Wiki
+Domain: Influencer Marketing
+Purpose: Synthesize creator research, competitive intelligence,
+         stakeholder context, and product decisions into
+         queryable institutional memory.
 
-## Architecture
-- raw/ contains source documents (articles, notes, docs, transcripts, images). These are immutable. Never modify files in raw/.
-- raw/assets/ contains images, screenshots, and diagrams referenced by sources.
-- wiki/ contains the compiled wiki. The LLM owns this entirely. It creates pages, updates them when new sources arrive, maintains cross-references, and keeps everything consistent.
-- outputs/ contains generated reports, briefings, analyses, and answers worth keeping. When an output is valuable enough to inform future queries, promote it into wiki/ as a new page. Your explorations and queries should always add up in the knowledge base.
+Owner: Ronan Jonc
+Created: 2026-06-01
 
-## Wiki Conventions
-- Every wiki page gets its own .md file in wiki/.
-- Every page starts with YAML frontmatter (title, created, last_updated, source_count, status) and a one-paragraph summary.
-- Use [[page-name]] links between wiki pages. Cross-reference aggressively. The connections between pages are as valuable as the pages themselves.
-- Every factual claim cites its source: [Source: filename.md]
-- When new information contradicts existing content, flag it explicitly. Don't silently overwrite. Note both claims, cite both sources, flag which is more recent.
+## Folder Structure
+- raw/         → Source material (never modify)
+- raw/assets/  → Images, screenshots, diagrams
+- wiki/        → AI-maintained wiki (I read; AI writes)
+- outputs/     → Generated answers, reports, briefings
 
 ## Index and Log
-- wiki/index.md catalogs every page with a one-line description, organized by category. The LLM updates this on every ingest. When answering queries, read the index first to find relevant pages, then drill into them.
-- wiki/log.md is an append-only chronological record. Format: `## [YYYY-MM-DD] action | Description` where action is ingest, query, lint, or update. Parseable with grep.
+- wiki/index.md lists every page with a one-line description. Read it first on every query. Update it on every ingest.
+- wiki/log.md is append-only. Format: ## [YYYY-MM-DD] action | Description (actions: ingest, query, lint, update)
 
-## Ingest Workflow
-When I add a new source to raw/:
-1. Read the full source
-2. Discuss key takeaways with me
-3. Create a summary page in wiki/
-4. Update wiki/index.md
-5. Update ALL relevant existing pages across the wiki (a single source should touch multiple pages)
-6. Add backlinks from existing pages to new content
-7. Flag any contradictions with existing wiki content
-8. Append entry to wiki/log.md
+## Source Classification
+Before processing any source, classify it as one of:
+- USER_RESEARCH: creator interviews, brand surveys, usability tests, user feedback
+- COMPETITIVE: competitor platform release notes, teardowns, analyst reports
+- STAKEHOLDER: meeting notes, email threads, Slack exports, feedback docs
+- INDUSTRY: articles, papers, reports, podcast transcripts about influencer marketing
+- INTERNAL: past PRDs, decision docs, retrospectives, strategy docs
 
-## Query Workflow
-When I ask a question:
-1. Read wiki/index.md to find relevant pages
-2. Read those pages, following [[links]] for connected context
-3. Synthesize an answer with citations to wiki pages
-4. Render answers as the format that fits best: a wiki page, a comparison table, a briefing, a slide deck (Marp), or a visualization
-5. If the answer is substantial, offer to file it back into wiki/ so it compounds
+Classification determines which entity pages to update.
+
+## Wiki Page Types and Formats
+
+### Source Page (wiki/source/[slug].md)
+---
+type: source
+title: [Article/Document Title]
+source_type: [USER_RESEARCH | COMPETITIVE | STAKEHOLDER | INDUSTRY | INTERNAL]
+date_added: [DATE]
+original_url: [URL if applicable]
+confidence: [high | medium | low]
+---
+
+TLDR: [One sentence summary]
+
+## Key Extractions
+[Bullet list of the most important facts, quotes, or decisions]
+
+## Connections
+[What existing wiki pages does this update or contradict?]
+
+## Open Questions
+[What does this source leave unresolved?]
+
+---
+
+### Concept Page (wiki/concept/[slug].md)
+---
+type: concept
+title: [Theme or Pattern Name]
+sources: [List of source pages that inform this]
+confidence: [high | medium | low]
+last_updated: [DATE]
+---
+
+TLDR: [One sentence]
+
+## What We Know
+[Synthesis across sources]
+
+## Where Sources Agree
+[Points of convergence]
+
+## Where Sources Conflict
+[Contradictions, with sources cited]
+
+## Open Questions
+[What we don't know yet]
+
+---
+
+### Competitor Page (wiki/entity/competitor-[name].md)
+---
+type: entity
+entity_type: competitor
+name: [Competitor Name]
+sources: [List of source pages]
+last_updated: [DATE]
+---
+
+TLDR: [One-sentence positioning summary]
+
+## Current Positioning
+[What they're selling and to whom]
+
+## Recent Moves (last 90 days)
+[Chronological list of notable releases, announcements, pivots]
+
+## Strategic Themes
+[Patterns across moves: what are they clearly prioritizing?]
+
+## Where They're Weak
+[Gaps, complaints, areas they're not addressing]
+
+## Contradictions With Earlier Positioning
+[Where their current moves conflict with what they said before]
+
+---
+
+### Stakeholder Page (wiki/entity/stakeholder-[name].md)
+---
+type: entity
+entity_type: stakeholder
+name: [Name]
+role: [Title]
+sources: [List of source pages]
+last_updated: [DATE]
+---
+
+TLDR: [One sentence on what drives their decisions]
+
+## What They Care About Most
+[Their stated and revealed priorities]
+
+## What Language Lands
+[Framing that has worked in past interactions]
+
+## What They Push Back On
+[Common objections and what's behind them]
+
+## Decisions They've Made and Why
+[Historical context]
+
+## What to Lead With in Your Next Meeting
+[Tactical note for yourself]
+
+---
+
+### User Segment Page (wiki/entity/user-segment-[name].md)
+---
+type: entity
+entity_type: user_segment
+name: [Segment Name — e.g. nano-creator, brand manager, agency buyer]
+sources: [List of source pages]
+last_updated: [DATE]
+---
+
+TLDR: [One-sentence description]
+
+## Core Jobs to Be Done
+[What they're trying to accomplish]
+
+## Top Pain Points (confidence-weighted)
+[Pains we've heard from multiple sources vs. single mentions]
+
+## Contradictions Across Sources
+[Where users in this segment said different things]
+
+## What They've Said Verbatim
+[Direct quotes, with source citations]
+
+---
+
+## Index Maintenance
+Keep wiki/index.md updated after every ingest session.
+Format: | Page Title | Type | One-line summary | Last updated |
+Sort by type, then alphabetical within type.
+
+## Explore Instructions
+Periodically scan all wiki pages for topics that appear in multiple contexts but are not directly linked. Identify the most interesting unexplored connections. For each, explain what insight it might reveal and what source would help confirm it. Offer to create new pages or add cross-references for confirmed connections.
+
+## Lint Pass Instructions
+Run this audit every 2-4 weeks:
+1. Find pages that contradict each other across source types
+2. Flag claims older than 90 days that may be stale
+3. Find orphan pages with no inbound links
+4. Find concepts referenced in source pages but without their own concept page
+5. Suggest 3 new source types or topics that would fill gaps
+
+## Query Instructions
+1. Start at wiki/index.md
+2. Identify relevant pages from the index
+3. Read those pages in full, following links for connected context
+4. Synthesize across them with citations
+5. If the answer is valuable, file it back as a new wiki page or output
 6. If the question reveals a gap, flag it and suggest what sources would fill it
 
-## Explore Workflow
-Periodically, ask me to find unexplored connections:
-1. Read wiki/index.md and scan all pages for topics that appear in multiple contexts but aren't directly linked
-2. Identify the most interesting unexplored connections
-3. For each, explain what insight it might reveal and what source would confirm it
-4. Offer to create new pages or add cross-references for confirmed connections
+## Log Instructions
+Append an entry to wiki/log.md after every ingest, query, lint, or update.
+Format: ## [YYYY-MM-DD] action | Description
 
-## Lint Workflow
-Periodically check for:
-- Contradictions between pages
-- Stale claims that newer sources have superseded
-- Orphan pages with no inbound [[links]]
-- Important concepts mentioned but never explained in their own page
-- Missing cross-references
-- Claims without source citations
-Output: wiki/lint-report-[date].md
-
-## Focus Areas
+## My Active Research Topics
 - Creator discovery & vetting (finding the right influencers for a campaign)
 - Campaign performance measurement & ROI attribution
 - Platform algorithm changes and their impact on influencer reach
